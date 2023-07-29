@@ -20,7 +20,7 @@ To add a settings page you need to call the RegisterMod function in OnInitialize
 * **resetButton** is an optional argument that defines whether or not the "Reset all settings" button will be available. Set it to true to show the button and false to not show the button. If you do not pass in this argument, it will default to true.  
 
 The RegisterMod function is stored in the ModSettingsMain class, and the controls are stored in the ControlStructs class.  
-Note that you can run RegisterMod multiple times in the same mod and have multiple mod pages, but you cannot have 2 registered mods with the same name.
+Note that you can run RegisterMod multiple times in the same mod and have multiple mod pages.
 
 Here is an example of a valid mod:  
 ```
