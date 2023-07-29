@@ -1,7 +1,7 @@
 Mod Settings supports every unity IMGUI control except for scrollbars. More info on each control is available in the [Unity docs](https://docs.unity3d.com/Manual/gui-Controls.html).
 
 # Label
-A Non-interactive bit of text.
+A non-interactive bit of text.
 
 2 Constructors:  
 
