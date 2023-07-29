@@ -47,3 +47,15 @@ namespace ExampleMod
     }
 }
 ```
+
+If you want to perform any sort of processing on values that are controlled by a control (For example, rounding a float), you should put it in the OnGUI callback, inside of an `if (renderGui) {}` block, like this:
+
+```
+public override void OnGUI()
+{
+    if (renderGui)
+    {
+        exampleFloat = Mathf.Round(exampleFloat, 2);
+    }
+}
+```
