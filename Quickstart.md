@@ -40,8 +40,6 @@ namespace ExampleMod
         public override void OnInitializeMelon()
         {
             Type exampleMod = typeof(ExampleModMain);
-            MelonLogger.Msg("what");
-
             RegisterMod("Example Mod", this, new object[] { new Label("This is a settings page"), new TextField(exampleMod.GetField("exampleText")) } );
         }
     }
