@@ -16,7 +16,7 @@ To add a settings page you need to call the RegisterMod function in OnInitialize
 `RegisterMod(string modName, object modClass, object[] controls, bool resetButton)`
 * **modName** is the name of your mod. It should be in the form of Pascal case, such as "ExampleMod"
 * **modClass** is the instance of the class containing all the values that will be modified in using the settings menu. If the values are in the class that is calling the OnInitializeMelon method, you can use `this`. If it is a different class, you need to get a reference to that class' instance. If the class is static, use `null`.  
-* **controls** is the list of controls that will be in your settings menu. The order of the controls in the array is the order that they will be displayed in on the settings menu. A full list of possible controls is found in the Controls page of the wiki.  
+* **controls** is the list of controls that will be in your settings menu. The order of the controls in the array is the order that they will be displayed in on the settings menu. A full list of possible controls is found in the [Controls](https://github.com/SirBaconIII/ModSettings/wiki/Controls) page of the wiki.  
 * **resetButton** is an optional argument that defines whether or not the "Reset all settings" button will be available. Set it to true to show the button and false to not show the button. If you do not pass in this argument, it will default to true.  
 
 The RegisterMod function is stored in the ModSettingsMain class, and the controls are stored in the ControlStructs class.  
