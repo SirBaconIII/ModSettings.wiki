@@ -59,4 +59,52 @@ field is the value that will be changed depending on the toggle. The variable th
 name is the text that will be displayed next to the toggle checkbox
 
 # Toolbar
-A row of buttons
+A row of buttons, only one can be active at a time. Used with enums or to switch between a limited amount of int options.
+
+1 Constructor:
+
+`Toolbar(FieldInfo field, string[] toolbarStrings)`  
+field is the value that will be changed depending on the button pressed. The variable that field represents must be of type int or an enum.  
+toolbarStrings is a string array of the text that will be displayed on the buttons. The number of elements in the array determines the number of buttons.
+
+# SelectionGrid
+Identical to a Toolbar, but the buttons are arranged in a grid instead of one row.
+
+1 Constructor:
+
+`SelectionGrid(FieldInfo field, string[] selectionStrings, int columnNumber)`
+field is the value that will be changed depending on the button pressed. The variable that field represents must be of type int or an enum.  
+toolbarStrings is a string array of the text that will be displayed on the buttons. The number of elements in the array determines the number of buttons.  
+columnNumber is the number of columns in the grid
+
+# HorizontalSlider
+A horizontally sliding knob. Used with floats or ints.
+
+4 Constructors:
+
+`HorizontalSlider(FieldInfo field, float minValue, float maxValue)`  
+`HorizontalSlider(FieldInfo field, FieldInfo minValueField, float maxValue)`  
+`HorizontalSlider(FieldInfo field, float minValue, FieldInfo maxValueField)`  
+`HorizontalSlider(FieldInfo field, FieldInfo minValueField, FieldInfo maxValueField)`  
+field is value that will be changed depending on the position of the knob. The variable that field represents must be of type int or float.
+minValue, minValueField, maxValue, maxValueField represent the minimum and maximum possible values. the minimum and maximum can be represented either by a float or a FieldInfo. Any combination of float and FieldInfo is valid. Use float when their values dont change and FieldInfo when the values will change. the variable that the FieldInfo version represents must be of type float.
+
+# VerticalSlider
+Identical to HorizontalSlider, but the slider is vertical instead of horizontal
+
+4 Constructors:
+
+`VerticalSlider(FieldInfo field, float minValue, float maxValue)`  
+`VerticalSlider(FieldInfo field, FieldInfo minValueField, float maxValue)`  
+`VerticalSlider(FieldInfo field, float minValue, FieldInfo maxValueField)`  
+`VerticalSlider(FieldInfo field, FieldInfo minValueField, FieldInfo maxValueField)`  
+field is value that will be changed depending on the position of the knob. The variable that field represents must be of type int or float.
+minValue, minValueField, maxValue, maxValueField represent the minimum and maximum possible values. the minimum and maximum can be represented either by a float or a FieldInfo. Any combination of float and FieldInfo is valid. Use float when their values dont change and FieldInfo when the values will change. the variable that the FieldInfo version represents must be of type float.
+
+# Spacing
+Empty, vertical space. Used for formatting. Note that this is the only control that is not on the unity controls page, and the struct doesn't match the IMGUI function name, which is `GUILayout.Space()`
+
+1 Constructor:
+
+`Spacing(int pixels)`  
+pixels is the amount of vertical space it creates in pixels.
