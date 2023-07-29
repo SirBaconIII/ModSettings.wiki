@@ -60,4 +60,4 @@ public override void OnGUI()
 }
 ```
 
-`renderGui` is a bool that is stored in the ModSettingsMain class, and is true when the GUI is open. Making your processing only run when the GUI is open helps with performance.
+`renderGui` is a bool that is stored in the ModSettingsMain class, and is true when the GUI is open. Making your processing only run when the GUI is open helps with performance by not doing unnecessary calculations when the GUI isn't open.
