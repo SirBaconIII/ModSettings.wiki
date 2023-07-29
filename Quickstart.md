@@ -21,29 +21,27 @@ The RegisterMod function is stored in the ModSettingsMain class, and the control
 Note that you can run RegisterMod multiple times in the same mod and have multiple mod pages, but you cannot have 2 registered mods with the same name.
 
 Here is an example of a valid mod:  
+```
+using MelonLoader;
+using ExampleMod;
+using System;
+using static ModSettings.ModSettingsMain;
+using static ModSettings.ControlStructs;
 
-`using MelonLoader;  `
-`using ExampleMod;  `
-`using System;  `
-`using static ModSettings.ModSettingsMain;  `
-`using static ModSettings.ControlStructs;  `
-  
-`[assembly: MelonInfo(typeof(ExampleModMain), "Example Mod", "0.1.0", "YourName")]  `
-`namespace ExampleMod  `
-`{  `
-    `class ExampleModMain : MelonMod  `
-    `{  `
-        `public string exampleText = "Hello world";  `
-  
-        `public override void OnInitializeMelon()  `
-        `{  `
-            `Type exampleMod = typeof(ExampleModMain);  `
-            `MelonLogger.Msg("what");  `
-  
-            `RegisterMod("Example Mod", this, new object[] { new Label("This is a settings page"), new TextField(exampleMod.GetField("exampleText")) } );  `
-        `}  `
-    `}  `
-`}  `
+[assembly: MelonInfo(typeof(ExampleModMain), "Example Mod", "0.1.0", "YourName")]
+namespace ExampleMod
+{
+    class ExampleModMain : MelonMod
+    {
+        public string exampleText = "Hello world";
 
+        public override void OnInitializeMelon()
+        {
+            Type exampleMod = typeof(ExampleModMain);
+            MelonLogger.Msg("what");
 
-
+            RegisterMod("Example Mod", this, new object[] { new Label("This is a settings page"), new TextField(exampleMod.GetField("exampleText")) } );
+        }
+    }
+}
+```
