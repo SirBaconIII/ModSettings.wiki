@@ -1,5 +1,4 @@
-## Mod Settings
-
+# Compatability
 Mod settings is made for Mono games after or on Unity 2021.2 and may not work on other unity versions or IL2CPP.
 
 # Versioning
